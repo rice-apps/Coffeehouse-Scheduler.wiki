@@ -15,5 +15,5 @@ TBD
 TBD
 ## Technical Scope
 TBD
-## Team organization and responsibilities 
+## Team Organization and Responsibilities 
 TBD
