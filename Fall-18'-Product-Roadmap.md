@@ -27,7 +27,7 @@ Bullet points is a _Story_
 * Research into how to effectively implement multiple calendars on backend and frontend
 
 # Semester 1
-## Stage 1 (4 Weeks)
+## Stage 1 
 ### Get the team familiar with new stack and workflow
 * Familiarize team with new codebase
 * Familiarize team with GraphQL (Prisma) and Apollo Client
