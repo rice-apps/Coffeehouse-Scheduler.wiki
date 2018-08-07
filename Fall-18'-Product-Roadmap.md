@@ -11,8 +11,8 @@
 | [Multi Calendar Support](#multi-calendar-support) | [Managing Multiple Calendars](#managing-multiple-calendars) | [Creating Calendars](#creating-calendars)| | EA |
 |  | | [Deleting calendars](#deleting-calendars) | | EA |
 |  | | [Editing calendars](#editing-calendars) | | EA |
-|  | | [Toggling/Viewing Between calendars](#toggling/viewing-between-calendars) | | EA |
-|  | [Scheduling Multiple Calendars](#scheduling-multiple-calendars) | [Scheduling/Unscheduling Employees](#scheduling/unscheduling-employees)
+|  | | [Toggling/Viewing Between calendars](#togglingviewing-between-calendars) | | EA |
+|  | [Scheduling Multiple Calendars](#scheduling-multiple-calendars) | [Scheduling/Unscheduling Employees](#schedulingunscheduling-employees)
 |  |  | [Adjusting Number of Needed Employees](#adjusting-number-of-needed-employees) |  |  |  |  |
 |  | [Inputing Availability for Multiple Calendars](#inputing-availability-for-multiple-calendars) | [Inputting availabilities into calendar](#inputting-availabilities-into-calendar) | deadline | EA
 | | | [Copy Availabilities between Calendars](#copy-availabilities-between-calendars) | deadline | EA
