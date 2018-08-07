@@ -18,7 +18,7 @@
 | | | [Copy Availabilities between Calendars](#copy-availabilities-between-calendars) | deadline | EA
 | [Enhance UX](#enhance-ux) | [Enhance Admin Functionalities](#enhance-admin-functionalities) | [Indicate if User is Already Scheduled on Day](#indicate-if-user-is-already-scheduled-on-day) | deadline | EA
 | | | [Set User Role](#set-user-role) | deadline | EA
-| | | [Indicate Shift Fullness](#indicate-shift-fullness) | deadline | EA
+| | | [Indicate Shift Fullness](#indicate-fullness-of-shift) | deadline | EA
 | | [Enhance Employee UX](#enhance-employee-ux) | [View Personal Schedule](#view-personal-schedule) | Early November | EA
 | Third Party Integrations | Google Calendar | Connecting Google Account to User Account | deadline | GA |
 |  |  | Creating Google Calendar Events |  |  |  |  |
